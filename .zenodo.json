@@ -1,0 +1,32 @@
+{
+  "title": "Disproof of Zhi-Wei Sun's Disjoint Cosets Conjecture (Kourovka Notebook Problem 20.99, 2004) and Complete Affirmative Resolution for All Finite p-Groups",
+  "upload_type": "software",
+  "description": "<p>Unconditional Lean 4.37.1 + Mathlib v4.37.1 formalization (zero sorry, zero native_decide, ~3.8 s kernel verification) resolving Problem 20.99 of the Kourovka Notebook (Z.-W. Sun 2004, FormalConjectures/Kourovka/20_99.lean): constructs an explicit finite metabelian {2, 3}-group G = X x Y = (A_4 x C_3) x (S_3 x C_2) of order 432 and k = 73 pairwise disjoint left cosets of subgroup indices [216, 144, 72, ..., 72] (covering 2 + 3 + 71*6 = 431 elements) such that gcd([G : H_i], [G : H_j]) = 72 < 73 = k for all 2,628 pairs i < j, proving the verbatim negation kourovka_20_99_disproved; and establishes the exact structural boundary by proving Sun's conjecture unconditionally for all finite p-groups, single-prime-power index systems, equal-index systems, k = 2, and the universal double-coset obstruction gcd([G:H],[G:K]) >= 2.</p>",
+  "creators": [
+    {
+      "name": "Voskresenskii, Aleksei",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-8385-9704"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib4",
+    "formal verification",
+    "math.GR",
+    "math.CO"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25601138",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/patators-commits/kourovka-20-99-sun-disjoint-cosets-conjecture-disproof",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

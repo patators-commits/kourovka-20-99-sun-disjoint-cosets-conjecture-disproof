@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Kourovka.«20.99».two_le_gcd_index_of_disjoint_cosets",
+    "Kourovka.«20.99».kourovka_20_99.variants.k_eq_two",
+    "Kourovka.«20.99».sum_index_quot_le_of_disjoint_cosets",
+    "Kourovka.«20.99».kourovka_20_99.variants.equal_index",
+    "Kourovka.«20.99».kourovka_20_99.variants.prime_power_indices",
+    "Kourovka.«20.99».kourovka_20_99.variants.isPGroup",
+    "Kourovka.«20.99».kourovka_20_99_disproved"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
