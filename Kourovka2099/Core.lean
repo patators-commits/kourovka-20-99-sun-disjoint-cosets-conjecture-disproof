@@ -23,7 +23,7 @@ public import Mathlib.Tactic.SplitIfs
 
 @[expose] public section
 
-namespace Kourovka.«20.99»
+namespace Kourovka.P20_99
 
 open Pointwise
 
@@ -463,4 +463,4 @@ theorem kourovka_20_99_disproved :
   rw [(he i).1,(he j).1] at hg
   exact (Nat.not_lt_of_ge hg) (gap hij)
 
-end Kourovka.«20.99»
+end Kourovka.P20_99

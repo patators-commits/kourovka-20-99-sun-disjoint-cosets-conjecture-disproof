@@ -14,7 +14,7 @@ public import Mathlib.Tactic.Ring
 
 @[expose] public section
 
-namespace Kourovka.«20.99»
+namespace Kourovka.P20_99
 
 open Pointwise
 
@@ -89,4 +89,4 @@ theorem kourovka_20_99_disproved :
         ∃ i j, i < j ∧ k ≤ Nat.gcd (H i).index (H j).index) := by
   sorry
 
-end Kourovka.«20.99»
+end Kourovka.P20_99

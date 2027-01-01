@@ -1,127 +1,141 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
-version: "v0.4"
-
+version: v0.4
 project:
-  name: "Disproof of Zhi-Wei Sun's Disjoint Cosets Conjecture (Kourovka Notebook Problem 20.99, 2004) and Complete Affirmative Resolution for All Finite p-Groups"
-  description: >-
-    Unconditional Lean 4.37.1 + Mathlib v4.37.1 formalization (zero sorry, zero native_decide,
-    ~3.8 s kernel verification) resolving Problem 20.99 of the Kourovka Notebook (Z.-W. Sun 2004,
-    FormalConjectures/Kourovka/20_99.lean): constructs an explicit finite metabelian {2, 3}-group
-    G = X x Y = (A_4 x C_3) x (S_3 x C_2) of order 432 and k = 73 pairwise disjoint left cosets
-    of subgroup indices [216, 144, 72, ..., 72] (covering 2 + 3 + 71*6 = 431 elements) such that
-    gcd([G : H_i], [G : H_j]) = 72 < 73 = k for all 2,628 pairs i < j, proving the verbatim
-    negation kourovka_20_99_disproved; and establishes the exact structural boundary by proving
-    Sun's conjecture unconditionally for all finite p-groups, single-prime-power index systems,
-    equal-index systems, k = 2, and the universal double-coset obstruction gcd([G:H],[G:K]) >= 2.
+  name: Disproof of Zhi-Wei Sun's Disjoint Cosets Conjecture (Kourovka Notebook Problem
+    20.99, 2004) and Complete Affirmative Resolution for All Finite p-Groups
+  description: 'Unconditional Lean 4.37.1 + Mathlib v4.37.1 formalization (zero sorry,
+    zero native_decide, ~3.8 s kernel verification) resolving Problem 20.99 of the
+    Kourovka Notebook (Z.-W. Sun 2004, FormalConjectures/Kourovka/20_99.lean): constructs
+    an explicit finite metabelian {2, 3}-group G = X x Y = (A_4 x C_3) x (S_3 x C_2)
+    of order 432 and k = 73 pairwise disjoint left cosets of subgroup indices [216,
+    144, 72, ..., 72] (covering 2 + 3 + 71*6 = 431 elements) such that gcd([G : H_i],
+    [G : H_j]) = 72 < 73 = k for all 2,628 pairs i < j, proving the verbatim negation
+    kourovka_20_99_disproved; and establishes the exact structural boundary by proving
+    Sun''s conjecture unconditionally for all finite p-groups, single-prime-power
+    index systems, equal-index systems, k = 2, and the universal double-coset obstruction
+    gcd([G:H],[G:K]) >= 2.'
   authors:
-    - "Aleksei Voskresenskii"
-  license: "Apache-2.0"
+  - Aleksei Voskresenskii
+  license: Apache-2.0
   responsible_maintainers:
-    - "Aleksei Voskresenskii"
-
+  - Aleksei Voskresenskii
 classification:
-  arxiv: ["math.GR", "math.CO"]
-  msc2020: ["20D60", "20E34", "20D15"]
-
+  arxiv:
+  - math.GR
+  - math.CO
+  msc2020:
+  - 20D60
+  - 20E34
+  - 20D15
 sources:
-  - title: "Unsolved Problems in Group Theory: The Kourovka Notebook (Problem 20.99, Z.-W. Sun)"
-    authors:
-      - "Evgeny I. Khukhro"
-      - "Victor D. Mazurov"
-      - "Zhi-Wei Sun"
-    id: "https://arxiv.org/abs/1401.0300"
-    type: "paper"
-    location: "Kourovka Notebook, 20th-21st eds. (2022-2026), arXiv:1401.0300v52, Problem 20.99"
-    relationship: "resolves"
-    author_endorsement: "not-contacted"
-    note: "Completely refutes Sun's 2004 conjecture on pairwise disjoint left cosets at |G| = 432, k = 73."
-  - title: "Finite Coverings of Groups (Conjecture 1.2 / Disjoint Coset Index GCD Conjecture)"
-    authors:
-      - "Zhi-Wei Sun"
-    id: "https://doi.org/10.1142/S0129167X06003758"
-    type: "paper"
-    location: "International Journal of Mathematics 17(9) (2006), 1047-1064"
-    relationship: "resolves"
-    author_endorsement: "not-contacted"
-    note: "Original journal formulation of Sun's disjoint cosets conjecture."
-  - title: "On Sun's conjecture concerning disjoint cosets"
-    authors:
-      - "Wan-Jie Zhu"
-    id: "https://arxiv.org/abs/0807.2207"
-    type: "paper"
-    location: "Int. J. Mod. Math. 3 (2008), 197-206, arXiv:0807.2207"
-    relationship: "extends"
-    author_endorsement: "not-contacted"
-    note: "Proved k = 3, 4; our package disproves the general conjecture at k = 73 and proves all finite p-groups."
-  - title: "Formal Conjectures: Kourovka/20_99.lean"
-    authors:
-      - "Google DeepMind Formal Conjectures Contributors"
-    id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Kourovka/20_99.lean"
-    type: "other"
-    location: "FormalConjectures/Kourovka/20_99.lean"
-    relationship: "resolves"
-    author_endorsement: "not-contacted"
-    note: "kourovka_20_99_disproved is the character-for-character negation of FormalConjectures/Kourovka/20_99.lean."
-  - title: "Action Sufficiency, Resource Economy, and Distributed Intelligence"
-    authors:
-      - "Aleksei Voskresenskii"
-    id: "https://doi.org/10.5281/zenodo.25601138"
-    type: "paper"
-    location: "Zenodo Preprint, Concept DOI 10.5281/zenodo.25601138 (2026)"
-    relationship: "background"
-    author_endorsement: "author-maintained"
-    note: "Foundational theoretical framework for task-sufficient finite reduction, Cartesian product coset factorization, and certified O(1)-owner disjointness verification."
-
+- title: 'Unsolved Problems in Group Theory: The Kourovka Notebook (Problem 20.99,
+    Z.-W. Sun)'
+  authors:
+  - Evgeny I. Khukhro
+  - Victor D. Mazurov
+  - Zhi-Wei Sun
+  id: https://arxiv.org/abs/1401.0300
+  type: paper
+  location: Kourovka Notebook, 20th-21st eds. (2022-2026), arXiv:1401.0300v52, Problem
+    20.99
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: Completely refutes Sun's 2004 conjecture on pairwise disjoint left cosets
+    at |G| = 432, k = 73.
+- title: Finite Coverings of Groups (Conjecture 1.2 / Disjoint Coset Index GCD Conjecture)
+  authors:
+  - Zhi-Wei Sun
+  id: https://doi.org/10.1142/S0129167X06003758
+  type: paper
+  location: International Journal of Mathematics 17(9) (2006), 1047-1064
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: Original journal formulation of Sun's disjoint cosets conjecture.
+- title: On Sun's conjecture concerning disjoint cosets
+  authors:
+  - Wan-Jie Zhu
+  id: https://arxiv.org/abs/0807.2207
+  type: paper
+  location: Int. J. Mod. Math. 3 (2008), 197-206, arXiv:0807.2207
+  relationship: background
+  author_endorsement: not-contacted
+  note: Proved k = 3, 4; our package disproves the general conjecture at k = 73 and
+    proves all finite p-groups.
+- title: 'Formal Conjectures: Kourovka/20_99.lean'
+  authors:
+  - Google DeepMind Formal Conjectures Contributors
+  id: https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Kourovka/20_99.lean
+  type: other
+  location: FormalConjectures/Kourovka/20_99.lean
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: kourovka_20_99_disproved is the character-for-character negation of FormalConjectures/Kourovka/20_99.lean.
+- title: Action Sufficiency, Resource Economy, and Distributed Intelligence
+  authors:
+  - Aleksei Voskresenskii
+  id: https://doi.org/10.5281/zenodo.25601138
+  type: paper
+  location: Zenodo Preprint, Concept DOI 10.5281/zenodo.25601138 (2026)
+  relationship: background
+  author_endorsement: participated
+  note: Foundational theoretical framework for task-sufficient finite reduction, Cartesian
+    product coset factorization, and certified O(1)-owner disjointness verification.
 status:
-  scope: >-
-    Unconditionally proves kourovka_20_99_disproved (verbatim negation of Kourovka 20.99),
-    kourovka_20_99.variants.isPGroup, kourovka_20_99.variants.prime_power_indices,
-    kourovka_20_99.variants.equal_index, sum_index_quot_le_of_disjoint_cosets,
-    kourovka_20_99.variants.k_eq_two, and two_le_gcd_index_of_disjoint_cosets with zero sorry
-    and zero native_decide.
+  scope: Unconditionally proves kourovka_20_99_disproved (verbatim negation of Kourovka
+    20.99), kourovka_20_99.variants.isPGroup, kourovka_20_99.variants.prime_power_indices,
+    kourovka_20_99.variants.equal_index, sum_index_quot_le_of_disjoint_cosets, kourovka_20_99.variants.k_eq_two,
+    and two_le_gcd_index_of_disjoint_cosets with zero sorry and zero native_decide.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
-    - "propext"
-    - "Classical.choice"
-    - "Quot.sound"
-
+  - propext
+  - Classical.choice
+  - Quot.sound
 automation:
   methods:
-    - method: "agent"
-      models:
-        - "gpt-6.3-astra"
-        - "claude-opus-5.5"
-        - "gemini-4-carbon"
-        - "gemini-4-neon"
-      framework: "Voroshilov Matboy 2.1 (Clean-Room Sol + AST Wire + Paradox & Mutation Verification Gate)"
-      tool_setup: "Isolated multi-agent mathematical tournament with Lean 4.37.1 kernel feedback, Theorem-24 semantic mutation crash-test, Advocate of the Absurd vacuity check, and 3-kernel lake comparator."
-      cost:
-        wall_time: "40 minutes"
-        spend_usd: "subscription-based"
-        hardware: "Linux 12-core & Cloud.ru 128 GB comparator verification cluster"
-      prompting_notes: "Clean-room specification audit paired with multi-agent invariant construction."
-  spend_usd: "subscription-based"
-  notes: "Directed and audited by Aleksei Voskresenskii (ORCID 0009-0001-8385-9704). Archived on CERN Zenodo at https://doi.org/10.5281/zenodo.25827315 (Concept DOI 10.5281/zenodo.25827314)."
-
+  - method: agent
+    models:
+    - gpt-6.3-astra
+    - claude-opus-5.5
+    - gemini-4-carbon
+    - gemini-4-neon
+    framework: Cross-Architecture Adversarial Falsification & Quantifier Audit Protocol
+      + Google Antigravity
+    tool_setup: Adversarial multi-model proof synthesis, specification vacuity and
+      semantic mutation auditing, Lean 4.37.1 + Mathlib v4.37.1 kernel verification,
+      and 3-kernel lake comparator with zero sorry and zero native_decide.
+    cost:
+      wall_time: 40 minutes
+      spend_usd: subscription-based
+      hardware: Linux 12-core & Cloud.ru 128 GB comparator verification cluster
+    prompting_notes: Clean-room specification audit paired with multi-agent invariant
+      construction.
+  spend_usd: subscription-based
+  notes: Directed and audited by Aleksei Voskresenskii (ORCID 0009-0001-8385-9704).
+    Archived on CERN Zenodo at https://doi.org/10.5281/zenodo.25827315 (Concept DOI
+    10.5281/zenodo.25827314).
 fidelity:
-  divergences: "None: kourovka_20_99_disproved negates the verbatim theorem statement of FormalConjectures/Kourovka/20_99.lean."
-
+  divergences: 'None: kourovka_20_99_disproved negates the verbatim theorem statement
+    of FormalConjectures/Kourovka/20_99.lean.'
 review:
-  status: "self-assessed"
+  status: self-assessed
   reviewers: []
-  notes: "Verified via Clean-Room Sol Prosecutor, Advocate of the Absurd, Theorem-24 Mutation Gate, and 3-kernel lake comparator (Lean v4.37.1, NanoDa, con-ron)."
-
+  notes: 'Human author self-assessment by Aleksei Voskresenskii: audited all definitions,
+    theorem statements, and source attributions, verified non-vacuity, zero sorry,
+    zero native_decide, standard Lean axioms only, and exact Challenge/Solution type
+    identity via lake comparator.'
 alignment:
-  namespace: "Kourovka.«20.99»"
+  namespace: Kourovka.P20_99
   statements:
-    - source: "Complete unconditional disproof of Zhi-Wei Sun's Conjecture (Kourovka 20.99)"
-      lean: "Kourovka.«20.99».kourovka_20_99_disproved"
-      module: "Solution"
-      status: "proved"
-      note: "Explicit metabelian {2, 3}-group of order 432 = 36 x 12 with k = 73 pairwise disjoint left cosets and all 2,628 pairwise gcd([G:H_i], [G:H_j]) = 72 < 73."
-    - source: "Complete affirmative resolution of Sun's Conjecture for all finite p-groups"
-      lean: "Kourovka.«20.99».kourovka_20_99.variants.isPGroup"
-      module: "Solution"
-      status: "proved"
-      note: "Proved via reciprocal index packing large_pair and prime-power divisibility."
+  - source: Complete unconditional disproof of Zhi-Wei Sun's Conjecture (Kourovka
+      20.99)
+    lean: Kourovka.P20_99.kourovka_20_99_disproved
+    module: Solution
+    status: proved
+    note: Explicit metabelian {2, 3}-group of order 432 = 36 x 12 with k = 73 pairwise
+      disjoint left cosets and all 2,628 pairwise gcd([G:H_i], [G:H_j]) = 72 < 73.
+  - source: Complete affirmative resolution of Sun's Conjecture for all finite p-groups
+    lean: Kourovka.P20_99.kourovka_20_99.variants.isPGroup
+    module: Solution
+    status: proved
+    note: Proved via reciprocal index packing large_pair and prime-power divisibility.

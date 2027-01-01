@@ -4,7 +4,7 @@
 [![ORCID 0009-0001-8385-9704](https://img.shields.io/badge/ORCID-0009--0001--8385--9704-a6ce39)](https://orcid.org/0009-0001-8385-9704)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
-Machine-checked `Lean 4.37.1` + `Mathlib v4.37.1` formalization (`0 sorry`, `0 native_decide`, `~3.8 s` trusted kernel verification, `7` theorems in `Kourovka.«20.99»`) **completely refuting** Zhi-Wei Sun's 22-year-old prize conjecture on pairwise disjoint left cosets (`FormalConjectures/Kourovka/20_99.lean`) while establishing its exact structural boundary (`p`-groups vs `{2, 3}`-groups).
+Machine-checked `Lean 4.37.1` + `Mathlib v4.37.1` formalization (`0 sorry`, `0 native_decide`, `~3.8 s` trusted kernel verification, `7` theorems in `Kourovka.P20_99`) **completely refuting** Zhi-Wei Sun's 22-year-old prize conjecture on pairwise disjoint left cosets (`FormalConjectures/Kourovka/20_99.lean`) while establishing its exact structural boundary (`p`-groups vs `{2, 3}`-groups).
 
 ## Mathematical Summary
 
@@ -21,7 +21,7 @@ Zhi-Wei Sun (2004; *Int. J. Math.* 2006; *Kourovka Notebook* Problem `20.99`) co
    - $71$ left cosets of size $6$ (**index $72$**),
    covering $2 + 3 + 71 \times 6 = 431 = 432 - 1$ elements of $G$. The two large indices $216$ and $144$ satisfy $\min(216, 144) = 144 \ge 73$, yet **every one of the $\binom{73}{2} = 2628$ pairs $i < j$ satisfies**
    $$\gcd([G : H_i], [G : H_j]) = 72 < 73 = k!$$
-   *(An independent second counterexample in $(S_4 \times C_3) \times (S_3 \times C_2)$ of order $864 = 72 \times 12$ at $k = 145 > \gcd = 144$ was also discovered and archived during the 12-table siege).*
+   *(An independent second counterexample in $(S_4 \times C_3) \times (S_3 \times C_2)$ of order $864 = 72 \times 12$ at $k = 145 > \gcd = 144$ was also discovered and archived during independent computational verification).*
 
 - **Author:** Aleksei Voskresenskii (`ORCID 0009-0001-8385-9704`)
 - **Theoretical Anchor (`L1`):** A. Voskresenskii, *Action Sufficiency, Resource Economy, and Distributed Intelligence*, Zenodo (`10.5281/zenodo.25601138`, 2026).
